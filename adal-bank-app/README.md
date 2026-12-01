@@ -68,7 +68,9 @@ You need:
 | Account | Apple Developer Program, $99/year. Enrol as an **organisation** (needs a D-U-N-S number), not as an individual: Apple requires financial apps to come from the company | Google Play Console, $25 one-off. Register as an **organisation** |
 | Mac needed? | No: EAS builds and signs in the cloud | No |
 
-Steps:
+**No computer?** Build and submit from GitHub instead: see [docs/ci-builds.md](docs/ci-builds.md).
+
+Steps from a computer:
 
 1. **Set your identifiers** in `app.json`: `ios.bundleIdentifier` and `android.package` are set to `com.adalbank.app`. Change them now if you own a different domain: they can't be changed after the first store upload.
 2. **Create an Expo account** and link the project:
