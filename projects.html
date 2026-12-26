@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects - Ibrahim Hassan</title>
+  <meta name="description" content="Technical projects by Ibrahim Hassan, including an IoT blockchain verification system built with Hyperledger Fabric and Contiki-NG.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Ibrahim Hassan - home">
+        <span class="site-logo__name">Ibrahim Hassan</span>
+        <span class="site-logo__role">IT support &amp; security operations</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">home</a>
+        <a href="work.html">work</a>
+        <a href="projects.html" aria-current="page">projects</a>
+        <a href="about.html">about</a>
+        <a href="credentials.html">credentials</a>
+        <a href="contact.html">contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1 class="page-heading">Projects</h1>
+        <p class="page-intro">
+          New projects, built from scratch and published one at a time. Each one gets
+          tests, automated checks and a write-up. GitHub links appear here as each
+          project is released.
+        </p>
+      </div>
+    </div>
+
+    <section aria-label="Project list">
+      <div class="container">
+        <div class="section-rule"><span>projects</span></div>
+
+        <!--
+          Static fallback content below is shown when JavaScript is disabled.
+          When JS runs, renderProjects() replaces this with dynamically rendered cards.
+          If you add a project to projects.js, also update this static block.
+        -->
+        <div id="projects-grid" class="project-grid">
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">linux-health-check</h3>
+              <span class="tag tag--status">in progress</span>
+            </div>
+            <p class="project-card__desc">
+              Bash tool that checks disk, memory, CPU load, failed systemd services, failed SSH logins and pending updates on a Linux server, writes a report, and runs daily on a systemd timer.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Bash</span>
+              <span class="tag">systemd</span>
+              <span class="tag">Linux</span>
+              <span class="tag">ShellCheck</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">ubuntu-server-hardening</h3>
+              <span class="tag tag--status">planned</span>
+            </div>
+            <p class="project-card__desc">
+              Takes a fresh Ubuntu Server VM to a secure baseline: SSH keys only, ufw firewall, fail2ban, automatic security updates and least-privilege sudo. Automated with Bash and Ansible, with a before/after write-up.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Bash</span>
+              <span class="tag">Ansible</span>
+              <span class="tag">Ubuntu</span>
+              <span class="tag">ufw</span>
+              <span class="tag">fail2ban</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">log-threat-detector</h3>
+              <span class="tag tag--status">planned</span>
+            </div>
+            <p class="project-card__desc">
+              Python tool that reads Linux auth.log and web server logs, detects brute-force logins and scanning, maps findings to MITRE ATT&amp;CK and outputs JSON alerts plus an HTML report.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Python</span>
+              <span class="tag">MITRE ATT&amp;CK</span>
+              <span class="tag">pytest</span>
+              <span class="tag">Log analysis</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">pcap-triage</h3>
+              <span class="tag tag--status">planned</span>
+            </div>
+            <p class="project-card__desc">
+              Python and Scapy tool for a first look at packet captures: protocol statistics, top talkers, suspicious DNS and HTTP traffic, and charts.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Python</span>
+              <span class="tag">Scapy</span>
+              <span class="tag">Wireshark</span>
+              <span class="tag">Network forensics</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">soc-home-lab</h3>
+              <span class="tag tag--status">planned</span>
+            </div>
+            <p class="project-card__desc">
+              Wazuh SIEM lab with an attacker VM: simulated attacks, custom detection rules, and each investigation written up like a real SOC ticket.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Wazuh</span>
+              <span class="tag">SIEM</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Incident response</span>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Academic work - described, not published (targets and code belong to the university) -->
+    <section class="page-section reveal" aria-labelledby="academic-heading">
+      <div class="container">
+        <div class="section-rule"><span>academic work</span></div>
+        <h2 class="subsection-heading" id="academic-heading">Academic work</h2>
+        <p class="muted" style="font-size: var(--size-sm); margin-bottom: var(--space-6); max-width: 54ch; line-height: 1.65;">
+          Selected coursework from the BEng in Cybersecurity and Forensics and the MSc in
+          Artificial Intelligence and Data Science at Edinburgh Napier. The code and reports
+          are not published because the target applications, datasets and lab environments
+          belong to the university, but I am happy to talk through any of them in detail.
+        </p>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Web application penetration test</h3>
+              <span class="tag tag--status">2025</span>
+            </div>
+            <p class="project-card__desc">
+              Black-box test of a university-provided web application following the PTES methodology: scoping, port scanning, vulnerability scanning, controlled exploitation and a client-style report. Findings included verbose server headers, an internal IP address leaked in redirects, missing HttpOnly cookie flags and weak password rules, each with a risk rating and remediation advice.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">PTES</span>
+              <span class="tag">Nmap</span>
+              <span class="tag">OpenVAS</span>
+              <span class="tag">Nikto</span>
+              <span class="tag">Burp Suite</span>
+              <span class="tag">Metasploit</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Securing a vulnerable banking web app</h3>
+              <span class="tag tag--status">2025</span>
+            </div>
+            <p class="project-card__desc">
+              Demonstrated and then fixed vulnerabilities in a deliberately insecure Java banking application, including XSS, SQL injection, IDOR, CSRF, weak session handling, insecure file uploads and code injection. Fixes used prepared statements, input validation and output encoding, CSRF tokens, access checks and safe upload handling, with each fix retested.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Java</span>
+              <span class="tag">OWASP Top 10</span>
+              <span class="tag">Burp Suite</span>
+              <span class="tag">Secure coding</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Blockchain security for campus IoT (Honours project)</h3>
+              <span class="tag tag--status">2025</span>
+            </div>
+            <p class="project-card__desc">
+              Permissioned Hyperledger Fabric network with two organisations recording events from simulated campus devices (card readers, CCTV, CO2 sensors, printers, smart lights). Wrote one smart contract per device type with input validation, duplicate-event rejection and audit history, plus a Node.js gateway receiving sensor data over UDP from a Contiki/Cooja simulation. Evaluated latency and resilience to device impersonation, tampering and denial of service.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Hyperledger Fabric</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Contiki / Cooja</span>
+              <span class="tag">Docker</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Disaster tweet classification (NLP)</h3>
+              <span class="tag tag--status">2026</span>
+            </div>
+            <p class="project-card__desc">
+              Built an end-to-end text classifier in Python deciding whether a tweet describes a real disaster: a cleaning pipeline for URLs, mentions, hashtags and stopwords, then TF-IDF features and a Random Forest. Tuned hyperparameters and n-gram ranges with GridSearchCV and stratified k-fold cross-validation, logging runs to Weights and Biases, and selected on F1 rather than accuracy because of class imbalance. Benchmarked against Logistic Regression and Naive Bayes on identical features; the tuned Random Forest did not beat them on the held-out test set. Rather than assume overfitting, I checked the splits and found almost no keyword overlap between them - a vocabulary shift that TF-IDF cannot bridge - and identified pretrained embeddings as the fix.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Python</span>
+              <span class="tag">scikit-learn</span>
+              <span class="tag">NLTK</span>
+              <span class="tag">TF-IDF</span>
+              <span class="tag">Weights &amp; Biases</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Prompting large language models</h3>
+              <span class="tag tag--status">2026</span>
+            </div>
+            <p class="project-card__desc">
+              Loaded and ran Llama and GPT-2 for text generation through Hugging Face Transformers, working with tokenisers, causal language modelling heads and inference pipelines.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Hugging Face</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">Llama</span>
+              <span class="tag">GPT-2</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Botnet detection with Snort IDS</h3>
+              <span class="tag tag--status">2023</span>
+            </div>
+            <p class="project-card__desc">
+              Built a virtual network with a botnet controller (Ubuntu) and an infected agent (Windows), installed Snort on a Linux server, and configured and tuned detection rules and alerting. Captured the command-and-control traffic in Wireshark to understand it and confirm the alerts fired.
+            </p>
+            <div class="project-card__tech">
+              <span class="tag">Snort</span>
+              <span class="tag">Wireshark</span>
+              <span class="tag">Ubuntu</span>
+              <span class="tag">Windows Server</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Practice and labs - not projects, but real hands-on work -->
+    <section class="page-section reveal" aria-labelledby="practice-heading">
+      <div class="container">
+        <div class="section-rule"><span>practice and labs</span></div>
+        <h2 class="subsection-heading" id="practice-heading">Hands-on practice</h2>
+        <p class="muted" style="font-size: var(--size-sm); margin-bottom: var(--space-6); max-width: 54ch; line-height: 1.65;">
+          Not projects as such, but real ongoing practice. These are the environments where
+          most of the security and network skills get tested.
+        </p>
+        <ul class="practice-list">
+          <li>
+            <strong>TryHackMe and Hack The Box</strong> - structured labs covering penetration
+            testing, network analysis and defensive techniques.
+          </li>
+          <li>
+            <strong>Capture the Flag competitions</strong> - periodic entry in CTF events,
+            primarily focused on network forensics and binary challenges.
+          </li>
+          <li>
+            <strong>Home IoT lab</strong> - physical lab for network configuration testing,
+            traffic analysis and device hardening practice.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Ibrahim Hassan, Edinburgh, Scotland</p>
+      <p>
+        <a href="https://github.com/pribrahimh" target="_blank" rel="noopener noreferrer">GitHub</a>
+        &nbsp;&middot;&nbsp;
+        <a href="https://linkedin.com/in/pribrahim" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        &nbsp;&middot;&nbsp;
+        <a href="contact.html">Contact</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script>
+    (function () {
+      var container = document.getElementById('projects-grid');
+      if (container && typeof renderProjects === 'function') {
+        renderProjects(container);
+      }
+    }());
+  </script>
+
+
+  <script>
+    document.documentElement.classList.add('js');
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var items = document.querySelectorAll('.reveal, .reveal--stagger');
+      if (reduce || !('IntersectionObserver' in window)) {
+        items.forEach(function (el) { el.classList.add('is-visible'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          var el = e.target;
+          var kids = el.classList.contains('reveal--stagger') ? el.children : [];
+          for (var i = 0; i < kids.length; i++) {
+            kids[i].style.transitionDelay = (i * 70) + 'ms';
+          }
+          el.classList.add('is-visible');
+          io.unobserve(el);
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      items.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>
